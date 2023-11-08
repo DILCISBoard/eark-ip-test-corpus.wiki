@@ -1,5 +1,3 @@
-Welcome to the eark-ip-test-corpus wiki!
-
 This wiki describes the E-ARK information package validation test corpus (hereafter called the test corpus).
 
 In general the test corpus comprises a set of human readable and machine readable test cases which also includes E-ARK information packages that contain valid and invalid samples related to each of the requirements within the following specifications: 
