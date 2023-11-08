@@ -26,17 +26,11 @@ Since there can be multiple METS.xmls on different levels in the information pac
 
 Principles
 ----------
-- Test cases should be based on a single requirement, although there may be
+- Test cases are based on a single requirement, although there may be
 dependencies on other requirements.
-- Metadata test cases should not generally represent invalid METS documents,
-  that is issues caught by METS schema validation
+- Issues caught by METS schema validation is considered out of scope.
 - A test case incorporates a set of rules that are the fine grained tests needed to completely validate the requirement.
+- Every test case should be atomic and minimal. Atomic means that it violates only a single aspect of the specification. Minimal means that it contains only the data and metadata required to ensure only a single validator error is produced.
 
-Atomicity
----------
-Every test case should be atomic and minimal. Atomic means that it violates only a single aspect of the specification. Minimal means that it contains only the data and metadata required to ensure only a single validator error is produced.
-
-A good starting principle is that there should be one test case per
-requirement. In practise this might not always be possible.
 
 
