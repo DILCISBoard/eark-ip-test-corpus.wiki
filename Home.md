@@ -3,7 +3,7 @@ This wiki describes the E-ARK information package validation test corpus (hereaf
 In general the test corpus comprises a set of human readable and machine readable test cases which also includes E-ARK information packages that contain valid and invalid samples related to each of the requirements within the following specifications: 
 - the [Common Specification for Information Packages](https://earkcsip.dilcis.eu/) (hereafter called CSIP)
 - the [E-ARK Specification for Submission Information Packages](https://earksip.dilcis.eu/) (hereafter called SIP)
-- the [E-ARK Specification for Dissemination Information Packages](https://earkdip.dilcis.eu/) (hereafter called DIP(https://earkdip.dilcis.eu/)) 
+- the [E-ARK Specification for Dissemination Information Packages](https://earkdip.dilcis.eu/) (hereafter called DIP) 
 
 ## What is a test case? 
 A test case consists of:
@@ -15,7 +15,7 @@ The xml-file is named testCase.xml. It follows a certain structure due to a gene
 -	describe packages that either conform to or violate the set of rules laid out in the test case.
 -	link to the name and location of the described packages.
 
-For a detailed description of the elements and the structure of the testCase.xml see here
+For a detailed description of the elements and the structure of the testCase.xml see [here](https://github.com/DILCISBoard/eark-ip-test-corpus/blob/integration/schema/testCase.xsd)
 
 
 ## Why do we have a test corpus?
